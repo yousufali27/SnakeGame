@@ -1,0 +1,22 @@
+{
+    "C_Cpp.default.compilerPath": "D:/mingw64/bin/g++.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.formatting": "clangFormat",
+    "files.associations": {
+        "*.cpp": "cpp",
+        "*.h": "cpp",
+        "SFML/Graphics.hpp": "cpp",
+        "SFML/Window.hpp": "cpp",
+        "SFML/System.hpp": "cpp"
+    },
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && D:/mingw64/bin/g++.exe $fileName -o $fileNameWithoutExt.exe -I D:/SFML-2.6.2/include -L D:/SFML-2.6.2/lib -lsfml-graphics -lsfml-window -lsfml-system && $dir$fileNameWithoutExt.exe"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true
+}
